@@ -5,3 +5,8 @@ services:
     build: .
     ports:
       - "3000:3000"
+    environment:
+      - DB_URL=${DB_URL}
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
